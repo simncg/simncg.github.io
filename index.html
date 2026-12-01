@@ -8,6 +8,7 @@
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
+  <script src="research-explorer.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -16,6 +17,7 @@
       <a class="wordmark" href="#about">Simón Caicedo Graciano</a>
       <nav aria-label="Main navigation">
         <a href="#about">About</a>
+        <a href="#explore">Explore</a>
         <a href="#research">Research</a>
         <a href="Simon_Caicedo_CV.pdf">CV</a>
         <a href="#contact">Contact</a>
@@ -44,6 +46,26 @@
         <p>Previously, I worked as a Data Science and Economics Consultant in the World Bank’s Development Research Group. I hold an M.Sc. in Data Science from the Barcelona School of Economics and a B.Sc. in Economics from Universidad del Rosario.</p>
         <a class="text-link" href="Simon_Caicedo_CV.pdf">Download my CV <span class="file-label">PDF</span></a>
       </section>
+      <section id="explore" aria-labelledby="explore-heading">
+        <h2 id="explore-heading">Why regulatory clarity matters</h2>
+        <p>The same rule can be harder to navigate when it leaves compliance open to interpretation. A fixed cost of resolving that uncertainty weighs more heavily on a small shipment.</p>
+        <div class="explorer" id="trade-explorer" hidden>
+          <div class="explorer-heading"><span class="explorer-kicker">An illustrative export market</span><span class="model-label">Conceptual model</span></div>
+          <p class="explorer-instruction">Move the slider to change ambiguity. Select a firm to inspect its shipment.</p>
+          <div class="ambiguity-label"><label for="ambiguity">Regulatory ambiguity</label><output id="ambiguity-level" for="ambiguity">35 / 100</output></div>
+          <input type="range" id="ambiguity" min="0" max="100" step="5" value="35" aria-describedby="model-note">
+          <div class="range-labels"><span>Clearer requirements</span><span>More open to interpretation</span></div>
+          <div class="scenario-buttons" role="group" aria-label="Compare regulatory scenarios"><button type="button" data-ambiguity="0">Clearer rules</button><button type="button" data-ambiguity="85">Ambiguous rules</button><button type="button" id="reset-market">Reset</button></div>
+          <div class="market-legend"><span><i class="legend-mark exporting" aria-hidden="true"></i>Exports</span><span><i class="legend-mark paused" aria-hidden="true"></i>Cost exceeds surplus</span></div>
+          <div id="firm-market" aria-label="Hypothetical firms grouped by shipment size"></div>
+          <p class="market-total" id="market-total" role="status" aria-live="polite" aria-atomic="true"></p>
+          <div class="firm-inspector" id="firm-inspector" aria-live="polite" aria-atomic="true"></div>
+          <p class="model-note" id="model-note">Hypothetical firms and model units, not empirical estimates. Regulatory requirements stay the same; only the assumed cost of interpreting them changes.</p>
+          <details class="model-assumptions"><summary>How this illustration works</summary><p>Each firm has one potential shipment. Operating surplus before compliance equals shipment size × 0.5. Expected fixed compliance cost equals 10 + 0.6 × the ambiguity setting. A shipment is made when its surplus covers that cost. Larger shipments have more surplus by construction; the same fixed cost is spread over more units. This simplified illustration is inspired by my research question, rather than a calibrated version of the paper’s model.</p></details>
+        </div>
+        <noscript><p>A fixed compliance cost is spread over fewer units in a smaller shipment. The interactive illustration is available when JavaScript is enabled.</p></noscript>
+        <p class="explorer-paper">Related manuscript: <a href="#ambiguity-paper">The Price of Ambiguity: Regulatory Text as a Fixed Cost of Trade</a>.</p>
+      </section>
       <section id="research" aria-labelledby="research-heading">
         <h2 id="research-heading">Research</h2>
         <h3 class="category">Publications</h3>
@@ -57,7 +79,7 @@
         </article>
         <h3 class="category">Working papers and research manuscripts</h3>
         <article class="paper">
-          <h4>The Price of Ambiguity: Regulatory Text as a Fixed Cost of Trade</h4>
+          <h4 id="ambiguity-paper">The Price of Ambiguity: Regulatory Text as a Fixed Cost of Trade</h4>
           <p class="paper-description">Regulatory ambiguity, firm size, and participation in export markets.</p>
           <details><summary>Abstract</summary>
             <p>I examine whether ambiguities in the texts of foreign technical regulations constitute a source of trade costs. I develop a model in which firms acquire regulatory knowledge upon entering a foreign market to reduce the risk of costly disagreements with enforcing authorities over what constitutes compliance. The model shows how regulatory ambiguity can disproportionately increase expected fixed shipment costs for smaller exporters. I use large language models to identify the decisions exporters must make to comply with technical regulations and measure ambiguity as the share of these decisions left open to interpretation. I link these regulations to Colombian customs records. Among firms exporting the same product to the same destination in the same year, smaller exporters ship less frequently and are more likely to temporarily interrupt exports under more ambiguous regulations, relative to larger exporters. These findings suggest that regulatory transparency requires more than making regulations available to exporters. By clarifying what constitutes compliance, governments may reduce the costs of serving foreign markets, particularly for smaller exporters, without relaxing regulatory requirements.</p>
