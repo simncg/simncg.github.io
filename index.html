@@ -8,9 +8,6 @@
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
-  <style>
-.shipment{padding:clamp(16px,4vw,30px);background:#f6f8f8;border:1px solid #dce4e5;border-radius:12px}.shipment fieldset{border:0;margin:0;padding:0}.shipment legend{font-weight:600}.shipment label{display:inline-block;padding:5px 16px 5px 0;cursor:pointer}.shipment input{accent-color:#245b78}.shipment blockquote{font:italic 1.22rem/1.45 Georgia,serif;border-left:3px solid #c59360;margin:15px 0 22px;padding-left:14px}.bill{display:flex;justify-content:space-between;gap:10px;border-block:1px solid #d1dcde;padding:12px 0;font-size:15px}.bill b{white-space:nowrap}.loads{display:grid;grid-template-columns:1fr 1fr;gap:16px}.load h3,.load p{margin:0}.load h3{font-size:16px}.load p,.caption{font-size:14px}.boxes{display:grid;grid-template-columns:repeat(5,1fr);align-content:end;gap:3px;width:min(100%,155px);height:72px;border-bottom:3px solid #687c83;margin-bottom:8px}.boxes i{aspect-ratio:1.2;background:linear-gradient(90deg,transparent 42%,#f6dab2 42% 58%,transparent 58%),#c69155;border:1px solid #926a42;border-radius:2px}.load strong{color:#245b78;font-size:clamp(14px,2vw,18px)}.shipment .caption{margin:20px 0 0}
-  </style>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -19,7 +16,6 @@
       <a class="wordmark" href="#about">Simón Caicedo Graciano</a>
       <nav aria-label="Main navigation">
         <a href="#about">About</a>
-        <a href="#explore">Explore</a>
         <a href="#research">Research</a>
         <a href="Simon_Caicedo_CV.pdf">CV</a>
         <a href="#contact">Contact</a>
@@ -43,20 +39,10 @@
       <section id="about" aria-labelledby="about-heading">
         <h2 id="about-heading">About me</h2>
         <p>I am a Predoctoral Research Fellow in the Department of Economics at Harvard University, working with Professor Melissa Dell.</p>
-        <p>My research interests are in <strong>international trade and political economy</strong>. I study how trade policy, regulatory design, and access to technology shape firms’ participation and performance in international markets. I am also interested in how political interests and institutions shape trade policy and long-run economic development.</p>
-        <p>In my work at Harvard, I develop and apply methods in deep learning, computer vision, and natural language processing to extract economic data from historical documents. This includes building computational pipelines for document digitization and historical record linkage.</p>
+        <p>My research interests are in <strong>international trade, political economy, and the application of deep learning and computational methods to economics</strong>. I study how trade policy, regulatory design, and access to technology shape firms’ participation and performance in international markets. I am also interested in how political interests and institutions shape trade policy and long-run economic development.</p>
+        <p>I have a longstanding interest in developing computational methods for economic research. I have built deep learning models to analyze satellite imagery and developed tools for working with text and images. At Harvard, I use computer vision and natural language processing to digitize historical documents and link records across datasets.</p>
         <p>Previously, I worked as a Data Science and Economics Consultant in the World Bank’s Development Research Group. I hold an M.Sc. in Data Science from the Barcelona School of Economics and a B.Sc. in Economics from Universidad del Rosario.</p>
         <a class="text-link" href="Simon_Caicedo_CV.pdf">Download my CV <span class="file-label">PDF</span></a>
-      </section>
-      <section id="explore" aria-labelledby="explore-heading">
-        <h2 id="explore-heading">One rule, two shipments</h2>
-        <p>Two exporters ship the same product. Both must document its origin. What happens to each shipment when the instructions leave more room for interpretation?</p>
-        <div class="shipment"><fieldset><legend>Choose the wording</legend><label><input type="radio" name="rule" checked> Clear</label> <label><input type="radio" name="rule"> Ambiguous</label></fieldset>
-        <blockquote id="wording">“Submit the certificate of origin with the shipment.”</blockquote>
-        <p class="bill">Cost to interpret the rule per shipment <b id="bill">20 coins</b></p><div class="loads" aria-live="polite"><div class="load"><h3>Small shipment</h3><p>2 boxes</p><div aria-hidden="true" class="boxes"><i></i><i></i></div><strong><span data-boxes="2">10</span> coins per box</strong></div><div class="load"><h3>Large shipment</h3><p>10 boxes</p><div aria-hidden="true" class="boxes"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><strong><span data-boxes="10">2</span> coins per box</strong></div></div>
-        <p class="caption">Each box carries a share of the same paperwork bill. The smaller shipment spreads it across only two boxes.</p></div>
-        <p class="model-note">Illustrative wording and costs. Assume both rules require the same certificate, and resolving the ambiguous wording costs an extra 20 coins per shipment.</p>
-        <p class="explorer-paper">Related manuscript: <a href="#ambiguity-paper">The Price of Ambiguity: Regulatory Text as a Fixed Cost of Trade</a>.</p>
       </section>
       <section id="research" aria-labelledby="research-heading">
         <h2 id="research-heading">Research</h2>
@@ -72,7 +58,6 @@
         <h3 class="category">Working papers and research manuscripts</h3>
         <article class="paper">
           <h4 id="ambiguity-paper">The Price of Ambiguity: Regulatory Text as a Fixed Cost of Trade</h4>
-          <p class="paper-description">Regulatory ambiguity, firm size, and participation in export markets.</p>
           <details><summary>Abstract</summary>
             <p>I examine whether ambiguities in the texts of foreign technical regulations constitute a source of trade costs. I develop a model in which firms acquire regulatory knowledge upon entering a foreign market to reduce the risk of costly disagreements with enforcing authorities over what constitutes compliance. The model shows how regulatory ambiguity can disproportionately increase expected fixed shipment costs for smaller exporters. I use large language models to identify the decisions exporters must make to comply with technical regulations and measure ambiguity as the share of these decisions left open to interpretation. I link these regulations to Colombian customs records. Among firms exporting the same product to the same destination in the same year, smaller exporters ship less frequently and are more likely to temporarily interrupt exports under more ambiguous regulations, relative to larger exporters. These findings suggest that regulatory transparency requires more than making regulations available to exporters. By clarifying what constitutes compliance, governments may reduce the costs of serving foreign markets, particularly for smaller exporters, without relaxing regulatory requirements.</p>
           </details>
@@ -107,21 +92,5 @@
       <footer>© 2026 Simón Caicedo Graciano</footer>
     </main>
   </div>
-<script>
-const rules = document.querySelectorAll('input[name="rule"]');
-function showRule() {
-  const ambiguous = rules[1].checked;
-  const cost = ambiguous ? 40 : 20;
-  document.getElementById('wording').textContent = ambiguous
-    ? '“Provide appropriate evidence of origin.”'
-    : '“Submit the certificate of origin with the shipment.”';
-  document.getElementById('bill').textContent = cost + ' coins';
-  document.querySelectorAll('[data-boxes]').forEach(value => {
-    value.textContent = cost / Number(value.dataset.boxes);
-  });
-}
-rules.forEach(rule => rule.addEventListener('change', showRule));
-showRule();
-</script>
 </body>
 </html>
